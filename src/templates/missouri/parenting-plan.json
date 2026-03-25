@@ -1,0 +1,19 @@
+{
+  "id": "mo-parenting-plan",
+  "name": "Missouri Parenting Plan",
+  "jurisdiction": "MO",
+  "steps": [
+    { "id": "parents", "title": "Parent Information", "fields": [
+      { "key": "parent1", "label": "Parent 1 Full Name", "type": "text", "required": true },
+      { "key": "parent2", "label": "Parent 2 Full Name", "type": "text", "required": true }
+    ]},
+    { "id": "children", "title": "Children", "fields": [
+      { "key": "childrenNames", "label": "Children's Names", "type": "textarea", "required": true },
+      { "key": "childrenDOBs", "label": "Dates of Birth", "type": "textarea", "required": true }
+    ]},
+    { "id": "schedule", "title": "Custody Schedule", "fields": [
+      { "key": "custodySchedule", "label": "Proposed Schedule", "type": "textarea", "required": true }
+    ]},
+    { "id": "review", "title": "Review & Submit", "fields": [] }
+  ]
+}

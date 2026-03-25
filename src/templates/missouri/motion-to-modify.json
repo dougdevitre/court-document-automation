@@ -1,0 +1,20 @@
+{
+  "id": "mo-motion-to-modify",
+  "name": "Missouri Motion to Modify Custody",
+  "jurisdiction": "MO",
+  "steps": [
+    { "id": "case-info", "title": "Case Information", "fields": [
+      { "key": "caseNumber", "label": "Case Number", "type": "text", "required": true },
+      { "key": "county", "label": "County", "type": "text", "required": true }
+    ]},
+    { "id": "parties", "title": "Parties", "fields": [
+      { "key": "petitionerName", "label": "Your Full Name", "type": "text", "required": true },
+      { "key": "respondentName", "label": "Other Parent's Full Name", "type": "text", "required": true }
+    ]},
+    { "id": "reason", "title": "Reason for Modification", "fields": [
+      { "key": "reason", "label": "What changed?", "type": "textarea", "required": true },
+      { "key": "requestedRelief", "label": "What are you asking the court to do?", "type": "textarea", "required": true }
+    ]},
+    { "id": "review", "title": "Review & Submit", "fields": [] }
+  ]
+}
